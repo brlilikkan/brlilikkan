@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="126" viewBox="0 0 440 126" role="img" aria-labelledby="name description">
+  <title id="name">Sistem Mühendisliği</title>
+  <desc id="description">BTK AKADEMİ · 13.12.2026 · Katılım belgesi</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#352039"/>
+      <stop offset="56%" stop-color="#20172D"/>
+      <stop offset="100%" stop-color="#161322"/>
+    </linearGradient>
+    <linearGradient id="icon" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#C75E9F" stop-opacity=".26"/>
+      <stop offset="100%" stop-color="#8261C3" stop-opacity=".08"/>
+    </linearGradient>
+    <clipPath id="round"><rect x="1" y="1" width="438" height="124" rx="19"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="438" height="124" rx="19" fill="url(#bg)" stroke="#9E4B90" stroke-width="1.5"/>
+  <g clip-path="url(#round)">
+    <circle cx="450" cy="-35" r="125" fill="none" stroke="#F6A1D4" opacity=".07" stroke-width="28"/>
+    <path d="M20 2H126" stroke="#F6A1D4" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <rect x="19" y="32" width="58" height="58" rx="17" fill="url(#icon)" stroke="#9E4B90" stroke-width="1.5"/>
+  <g fill="none" stroke="#F6A1D4" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" transform="translate(32 43)">
+    <circle cx="16" cy="12" r="11"/>
+    <path d="m11 12 3.5 3.6L21 8.5M9 22 6 35l10-5 10 5-3-13"/>
+  </g>
+  <text x="95" y="31" fill="#F6A1D4" font-family="Arial, Helvetica, sans-serif" font-size="13.5" letter-spacing="1.25" font-weight="700">BTK AKADEMİ</text>
+  <text x="95" y="63" fill="#FFF3FC" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">Sistem Mühendisliği</text>
+  <text x="95" y="92" fill="#D7C0DC" font-family="Arial, Helvetica, sans-serif" font-size="13.5" letter-spacing=".2">Katılım belgesi <tspan fill="#F6A1D4">·</tspan> 13.12.2026</text>
+  <path d="M409 24h11v11m-11 0 11-11" fill="none" stroke="#F6A1D4" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+</svg>
