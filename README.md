@@ -52,15 +52,27 @@ PatiPay, hayvan dostlarıyla ilgili ilanları ve sosyal etkileşimleri tek bir m
 
 ## 🎓 Sertifikalarım / Certifications
 
-| Eğitim / Certificate | Kurum / Issuer | Belge tarihi | Belge |
-| :--- | :--- | :--- | :--- |
-| Sistem Mühendisliği | BTK Akademi | 13.12.2026 | [Görüntüle](https://www.linkedin.com/feed/update/urn:li:activity:7537891651491360768/) |
-| İş Sağlığı ve Güvenliği | YTNK TV (ÇASGEM eğitimi) | 10.06.2026 | [Görüntüle](https://www.linkedin.com/feed/update/urn:li:activity:7470436470323957760/) |
-| Web Sitesi Kullanılabilirliği | BTK Akademi | 25.11.2025 | [Görüntüle](https://www.linkedin.com/feed/update/urn:li:activity:7463575275902087168/) |
-| Çevik Proje Yönetimi | BTK Akademi | 27.10.2025 | [Görüntüle](https://www.linkedin.com/feed/update/urn:li:activity:7463574059591675904/) |
-| Bilgi Teknolojilerine Giriş | BTK Akademi | 30.09.2025 | [Görüntüle](https://www.linkedin.com/feed/update/urn:li:activity:7463572969072680960/) |
+### BTK Akademi sertifikalarım
 
-[![LinkedIn](https://img.shields.io/badge/Sertifika%20Payla%C5%9F%C4%B1mlar%C4%B1m-C7518C?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/beril-il%C4%B1kkan-72746032b/recent-activity/images/)
+<p align="center">
+  <a href="https://www.linkedin.com/feed/update/urn:li:activity:7537891651491360768/"><img src="./certificates/sistem-muhendisligi.svg" width="48%" alt="Sistem Mühendisliği — BTK AKADEMİ — 13.12.2026"></a>
+  <a href="https://www.linkedin.com/feed/update/urn:li:activity:7463575275902087168/"><img src="./certificates/web-kullanilabilirligi.svg" width="48%" alt="Web Sitesi Kullanılabilirliği — BTK AKADEMİ — 25.11.2025"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/feed/update/urn:li:activity:7463574059591675904/"><img src="./certificates/cevik-proje-yonetimi.svg" width="48%" alt="Çevik Proje Yönetimi — BTK AKADEMİ — 27.10.2025"></a>
+  <a href="https://www.linkedin.com/feed/update/urn:li:activity:7463572969072680960/"><img src="./certificates/bilgi-teknolojileri.svg" width="48%" alt="Bilgi Teknolojilerine Giriş — BTK AKADEMİ — 30.09.2025"></a>
+</p>
+
+### Diğer eğitimler
+
+<p align="center">
+  <a href="https://www.linkedin.com/feed/update/urn:li:activity:7470436470323957760/"><img src="./certificates/is-sagligi-guvenligi.svg" width="48%" alt="İş Sağlığı ve Güvenliği — YTNK TV • ÇASGEM EĞİTİMİ — 10.06.2026"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/beril-il%C4%B1kkan-72746032b/recent-activity/images/"><img src="https://img.shields.io/badge/LinkedIn-T%C3%BCm%20sertifika%20belgelerim-C7518C?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn — Tüm sertifika belgelerim"></a>
+</p>
 
 ## 📈 Gelişim yolculuğum
 
