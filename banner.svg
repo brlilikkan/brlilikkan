@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+<title id="title">Beril Ilıkkan — Android Developer</title>
+<desc id="desc">Animated violet and turquoise banner with a mobile device, orbiting nodes, and subtle flowing code lines.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#11152c"/><stop offset=".55" stop-color="#24204b"/><stop offset="1" stop-color="#0e2539"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#ae8bff"/><stop offset="1" stop-color="#50e3cc"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#8b5cf6" stop-opacity=".28"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#b3b5e3" stroke-opacity=".075"/></pattern>
+  <clipPath id="clip"><rect width="1000" height="280" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1000" height="280" fill="url(#bg)"/><rect width="1000" height="280" fill="url(#grid)"/>
+<circle cx="800" cy="132" r="230" fill="url(#glow)"><animate attributeName="r" values="205;255;205" dur="7s" repeatCount="indefinite"/></circle>
+<path d="M-40 254C122 177 182 325 355 244S635 162 790 238 1010 183 1040 165" stroke="#9d8aff" opacity=".24" stroke-width="2" fill="none"/>
+<path d="M-40 265C122 188 182 336 355 255S635 173 790 249 1010 194 1040 176" stroke="#50e3cc" opacity=".5" stroke-width="2" stroke-dasharray="8 18" fill="none"><animate attributeName="stroke-dashoffset" values="0;-104" dur="5s" repeatCount="indefinite"/></path>
+<g font-family="Verdana,Arial,sans-serif">
+  <rect x="44" y="43" width="43" height="4" rx="2" fill="url(#accent)"/>
+  <text x="100" y="49" font-size="12" letter-spacing="2.8" fill="#b5b2ed">HELLO, WORLD!</text>
+  <text x="42" y="114" font-size="44" font-weight="700" fill="#f9f7ff" letter-spacing=".1">Beril Ilıkkan</text>
+  <text x="46" y="151" font-size="20" font-weight="600" fill="#8feee0">Android Developer in the making</text>
+  <text x="46" y="184" font-size="14" fill="#c7c7e2">Kotlin · Jetpack Compose · Firebase · Cloudinary</text>
+  <rect x="46" y="207" width="224" height="30" rx="15" fill="#161c35" stroke="#8172c2" stroke-opacity=".7"/>
+  <circle cx="63" cy="222" r="4" fill="#50e3cc"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="76" y="227" font-size="12" fill="#d9d6ff">Bozok University / PatiPay</text>
+</g>
+<g transform="translate(800 138)">
+  <circle r="103" stroke="#b79fff" stroke-opacity=".35" stroke-dasharray="3 8" fill="none"/>
+  <circle r="77" stroke="#6ae7d9" stroke-opacity=".18" fill="none"/>
+  <g><circle cx="103" cy="0" r="5" fill="#59ebd7"/><circle cx="-103" cy="0" r="3" fill="#b998ff"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/></g>
+  <g><circle cx="0" cy="-77" r="4" fill="#c4a6ff"/><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="11s" repeatCount="indefinite"/></g>
+  <g>
+    <rect x="-47" y="-81" width="94" height="162" rx="17" fill="#10182e" stroke="url(#accent)" stroke-width="2.5"/>
+    <rect x="-37" y="-66" width="74" height="127" rx="9" fill="#20294a"/>
+    <rect x="-14" y="-74" width="28" height="3" rx="1.5" fill="#a6a9db"/>
+    <rect x="-28" y="-54" width="56" height="35" rx="6" fill="#5c4c97"/>
+    <g fill="#d7ccff"><ellipse cx="-9" cy="-43" rx="3.5" ry="5"/><ellipse cx="0" cy="-46" rx="3.5" ry="5"/><ellipse cx="9" cy="-43" rx="3.5" ry="5"/><path d="M-12-32Q-10-40 0-40T12-32Q12-25 0-29T-12-32"/></g>
+    <rect x="-28" y="-12" width="56" height="28" rx="5" fill="#121b30"/>
+    <rect x="-23" y="-6" width="39" height="3" rx="1.5" fill="#78e7d5"><animate attributeName="width" values="14;39;26;14" dur="4s" repeatCount="indefinite"/></rect>
+    <rect x="-23" y="2" width="46" height="3" rx="1.5" fill="#716caa"/>
+    <rect x="-28" y="23" width="26" height="24" rx="5" fill="#8168ca"/>
+    <rect x="2" y="23" width="26" height="24" rx="5" fill="#317b88"/>
+    <rect x="-13" y="69" width="26" height="3" rx="1.5" fill="#9a99c8"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4s" repeatCount="indefinite"/>
+  </g>
+  <g font-family="monospace" font-size="19" fill="#b8a5ff"><text x="-145" y="-43">&lt;/&gt;</text><text x="97" y="66" fill="#65e6d3">{ }</text></g>
+</g>
+</g>
+<rect x="1" y="1" width="998" height="278" rx="19" fill="none" stroke="#8b86b8" stroke-opacity=".5"/>
+</svg>
