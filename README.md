@@ -24,6 +24,8 @@ Merhaba, ben **Beril Ilıkkan**. Yozgat Bozok Üniversitesi Bilgisayar Programc�
 
 PatiPay, hayvan dostlarıyla ilgili ilanları ve sosyal etkileşimleri tek bir mobil uygulamada bir araya getiren bir ekip projesidir.
 
+![PatiPay tanıtımı — Kayıp dostları birlikte bulalım, kayıp hayvan ilanları ana sayfası](./patipay-tanitim.svg)
+
 **Rolüm:** Ana sayfa, sosyal medya ve iletişim modüllerinden sorumlu ekip üyesi.
 
 | Sorumluluk alanım | Projedeki görevlerim |
