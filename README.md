@@ -1,4 +1,4 @@
-![Beril Ilıkkan — Android Developer | Kotlin • Jetpack Compose • Firebase](./banner.svg)
+![Beril Ilıkkan — Android Developer | Kotlin • Jetpack Compose • Firebase](./banner.svg?v=2)
 
 <div align="center">
 
