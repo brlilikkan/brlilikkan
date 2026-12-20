@@ -1,16 +1,63 @@
-## Hi there 👋
+![Beril Ilıkkan — Android Developer | Kotlin • Jetpack Compose • Firebase](./banner.svg)
 
-<!--
-**brlilikkan/brlilikkan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose)
+[![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=102028)](https://developer.android.com/studio)
+[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=202030)](https://firebase.google.com/)
+[![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)](https://cloudinary.com/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/beril-il%C4%B1kkan-72746032b/) · [GitHub](https://github.com/brlilikkan)
+
+</div>
+
+## 👋 Hakkımda / About Me
+
+Merhaba, ben **Beril Ilıkkan**. Yozgat Bozok Üniversitesi Bilgisayar Programcılığı öğrencisiyim. Kotlin ve Jetpack Compose ile Android mobil uygulama geliştirme üzerine çalışıyorum. Özellikle kullanıcı arayüzleri, sosyal uygulamalar ve Firebase tabanlı kullanıcı etkileşimleri alanlarında proje deneyimi kazanıyorum.
+
+*Computer Programming student at Bozok University, developing Android applications with Kotlin, Jetpack Compose and Firebase.*
+
+## 🐾 Öne çıkan proje — PatiPay
+
+**Hayvan Sahiplendirme ve Dayanışma Uygulaması** · Android · Üniversite grup projesi
+
+PatiPay, hayvan dostlarıyla ilgili ilanları ve sosyal etkileşimleri tek bir mobil uygulamada bir araya getiren bir ekip projesidir.
+
+**Rolüm:** Ana sayfa, sosyal medya ve iletişim modüllerinden sorumlu ekip üyesi.
+
+| Sorumluluk alanım | Projedeki görevlerim |
+| :--- | :--- |
+| Mobil arayüz | Ana sayfa tasarımı, keşfet ekranı ve içerik listeleme |
+| Kayıp dostlar | Kayıp hayvan ilanları sistemi |
+| Sosyal etkileşim | Gönderi paylaşımı, takipçi ve takip edilen kullanıcı yönetimi |
+| İletişim | Kullanıcılar arası özel mesajlaşma ve uygulama içi bildirimler |
+| Medya & içerik | Fotoğraf yükleme, görsel yönetimi, uygunsuz içerik ve kelime filtreleme |
+
+[Proje deposu](https://github.com/yavuzdozdoz/PatiPay) · 🔒 Ekip deposu (erişim yetkisi gerekir)
+
+## 🛠️ Teknolojiler
+
+| Alan | Kullandığım araçlar |
+| :--- | :--- |
+| Programlama | Kotlin |
+| Mobil arayüz | Jetpack Compose |
+| Kimlik doğrulama | Firebase Authentication |
+| Veri yönetimi | Cloud Firestore |
+| Görsel yükleme | Cloudinary |
+| Geliştirme ortamı | Android Studio |
+| Sürüm kontrolü | Git & GitHub |
+
+## 📈 Gelişim yolculuğum
+
+- Android uygulamalarında kullanıcı odaklı ve anlaşılır arayüzler geliştirmek.
+- Firebase ile kullanıcı verileri ve sosyal özellikleri yönetme deneyimimi ilerletmek.
+- Ekip çalışması, sürüm kontrolü ve mobil uygulama geliştirme becerilerimi güçlendirmek.
+
+## 🤝 İletişim
+
+Profesyonel bağlantılar ve proje çalışmalarım için [LinkedIn profilim](https://www.linkedin.com/in/beril-il%C4%B1kkan-72746032b/) üzerinden bana ulaşabilirsin.
+
+---
+
+<div align="center"><sub>Learning, building & growing — one project at a time. ✨</sub></div>
