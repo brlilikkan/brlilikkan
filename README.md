@@ -50,6 +50,18 @@ PatiPay, hayvan dostlarıyla ilgili ilanları ve sosyal etkileşimleri tek bir m
 | Geliştirme ortamı | Android Studio |
 | Sürüm kontrolü | Git & GitHub |
 
+## 🎓 Sertifikalarım / Certifications
+
+| Eğitim / Certificate | Kurum / Issuer | Belge tarihi | Belge |
+| :--- | :--- | :--- | :--- |
+| Sistem Mühendisliği | BTK Akademi | 13.12.2026 | [Görüntüle](https://www.linkedin.com/feed/update/urn:li:activity:7537891651491360768/) |
+| İş Sağlığı ve Güvenliği | YTNK TV (ÇASGEM eğitimi) | 10.06.2026 | [Görüntüle](https://www.linkedin.com/feed/update/urn:li:activity:7470436470323957760/) |
+| Web Sitesi Kullanılabilirliği | BTK Akademi | 25.11.2025 | [Görüntüle](https://www.linkedin.com/feed/update/urn:li:activity:7463575275902087168/) |
+| Çevik Proje Yönetimi | BTK Akademi | 27.10.2025 | [Görüntüle](https://www.linkedin.com/feed/update/urn:li:activity:7463574059591675904/) |
+| Bilgi Teknolojilerine Giriş | BTK Akademi | 30.09.2025 | [Görüntüle](https://www.linkedin.com/feed/update/urn:li:activity:7463572969072680960/) |
+
+[![LinkedIn](https://img.shields.io/badge/Sertifika%20Payla%C5%9F%C4%B1mlar%C4%B1m-C7518C?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/beril-il%C4%B1kkan-72746032b/recent-activity/images/)
+
 ## 📈 Gelişim yolculuğum
 
 - Android uygulamalarında kullanıcı odaklı ve anlaşılır arayüzler geliştirmek.
